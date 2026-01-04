@@ -1,0 +1,14 @@
+nav li{
+    list-style: none;
+    display: inline;
+    margin: 20px;
+}
+nav li:hover{
+    background-color: yellowgreen;
+}
+nav li{
+    text-decoration: none;
+}
+footer{
+    text-align: center;
+}
